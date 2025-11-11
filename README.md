@@ -11,27 +11,29 @@
 <img width="1920" height="919" alt="image" src="https://github.com/user-attachments/assets/1a3f6739-5f0e-477e-be24-8b8a5596e653" />
 
 
----
-
-## 📁 项目结构
 
 ```
-hello-snippets-dual/
-├── worker.js                    # ✅ Workers 独立部署版本
-├── worker-pages.js              # ✅ Pages 内联 Worker 源码
-├── public/
-│   ├── index.html              # ✅ Pages 静态 HTML 页面
-│   └── _worker.js              # ✅ Pages 内联 Worker（复制自 worker-pages.js）
-├── functions/
-│   └── api/
-│       └── check-link.js       # ✅ Pages Functions API（备选）
-├── README.md                    # 📖 本文件
-├── DEPLOYMENT.md               # 📖 详细部署指南
-├── wrangler.toml               # ⚙️ Wrangler 配置
-├── package.json                # 📦 NPM 配置
-├── .gitignore                  # 🚫 Git 忽略
-└── LICENSE                     # 📜 MIT 许可证
-```
+⚠️ 免责声明
+本免责声明适用于 GitHub 上的 “snipets” 项目（以下简称“本项目”），项目链接为：https://github.com/xtgm/hello-snippets
+
+用途
+本项目仅供教育、研究和安全测试目的而设计和开发。旨在为安全研究人员、学术界人士及技术爱好者提供一个探索和实践网络通信技术的工具。
+
+合法性
+在下载和使用本项目代码时，必须遵守使用者所适用的法律和规定。使用者有责任确保其行为符合所在地区的法律框架、规章制度及其他相关规定。
+
+免责
+作为本项目的 作者【非首次开发】，我 LH 强调本项目仅应用于合法、道德和教育目的。
+作者不认可、不支持亦不鼓励任何形式的非法使用。如果发现本项目被用于任何非法或不道德的活动，作者将对此强烈谴责。
+作者对任何人或组织利用本项目代码从事的任何非法活动不承担责任。使用本项目代码所产生的任何后果，均由使用者自行承担。
+作者不对使用本项目代码可能引起的任何直接或间接损害负责。
+为避免任何意外后果或法律风险，使用者应在使用本项目代码后的 24 小时内删除代码。
+通过使用本项目代码，使用者即表示理解并同意本免责声明的所有条款。如使用者不同意这些条款，应立即停止使用本项目。
+
+作者保留随时更新本免责声明的权利，且不另行通知。最新版本的免责声明将发布在本项目的 GitHub 页面上。
+
+
+以下为三种代码部署模式预览：
 
 ---
 
@@ -57,6 +59,44 @@ hello-snippets-dual/
 
 ---
 
+--- ### worker 部署（小白最优选择）
+部署 CF Worker：
+
+登录你的cloudflare
+找到计算和AI里的Workers 和 Pages：
+选择从 Hello World! 开始：
+<img width="828" height="663" alt="image" src="https://github.com/user-attachments/assets/ae3da883-4ebb-4947-94b7-80978c619dfb" />
+
+输入任意的work名称之后点击部署即可
+<img width="1339" height="733" alt="image" src="https://github.com/user-attachments/assets/be717f60-0f29-40fe-8159-e442942fb955" />
+
+然后在cloudflare的Workers 和 Pages里面 找到你部署好的work项目 以我的snip-work项目为例： 点击编辑代码
+<img width="1636" height="135" alt="image" src="https://github.com/user-attachments/assets/687c865d-6c4b-4f6a-8c14-75c4417ca51f" />
+将 worker.js 的内容粘贴到 Worker 编辑器中并完成部署
+
+------------------------------------------------------------------------
+
+
+```
+
+### Pages 部署（懒人推荐）
+
+#### 方法 A: GitHub 自动部署
+
+部署 CF Pages：
+
+在 Github 上先 Fork 本项目，并点上 Star !!!
+在 CF Pages 控制台中选择 连接到 Git后，选中 hello-snippets项目后点击 开始设置。
+
+
+----------------------------------------------------------
+
+
+
+
+
+
+
 ## ✨ 功能特点
 
 ### 🎨 视觉效果
@@ -79,48 +119,8 @@ hello-snippets-dual/
    - 🟢 链接正常 - 绿色标签 + ✓ 图标
    - 🔴 链接失效 - 红色标签 + ✗ 图标
 
----
 
-## 🚀 快速开始
-
-### Workers 部署（最快）
-
-```bash
-# 1. 安装 Wrangler
-npm install -g wrangler
-
-# 2. 登录
-wrangler login
-
-# 3. 部署
-wrangler deploy worker.js
-
-# 4. 访问生成的 URL
-```
-
-### Pages 部署（推荐）
-
-#### 方法 A: GitHub 自动部署
-
-1. **推送到 GitHub**
-   ```bash
-   git init
-   git add .
-   git commit -m "Initial commit"
-   git remote add origin https://github.com/YOUR_USERNAME/hello-snippets-dual.git
-   git push -u origin main
-   ```
-
-2. **连接 Cloudflare Pages**
-   - 登录 [Cloudflare Dashboard](https://dash.cloudflare.com/)
-   - Workers & Pages → Create → Pages → Connect to Git
-   - 选择仓库
-   - 配置:
-     - Build output directory: `public`
-     - 其他留空
-   - Save and Deploy
-
-3. **完成！** 🎉
+以下为CLI部署方法 【小白不用看】：
 
 #### 方法 B: CLI 部署
 
@@ -207,7 +207,7 @@ const subscriptionUrl = 'https://你的新链接.com';
 | 性能 | ⭐⭐⭐⭐⭐ | ⭐⭐⭐⭐⭐ | ⭐⭐⭐⭐ |
 | 推荐度 | ⭐⭐⭐⭐ | ⭐⭐⭐⭐⭐ | ⭐⭐⭐ |
 
-**💡 推荐: Pages + _worker.js（模式2）- 性能最佳，部署最简单！**
+**💡 推荐: Pages + _worker.js（模式2）- 性能最佳，部署最简单！** 【这个是pages+github链接的部署方式】
 
 ---
 
@@ -250,7 +250,7 @@ const subscriptionUrl = 'https://你的新链接.com';
 ## 📞 支持
 
 - **Telegram群组**: https://t.me/zyssadmin
-- telegram作者：https://t.me/ym94203
+- telegram作者**：https://t.me/ym94203
 - **Cloudflare Docs支持**: https://developers.cloudflare.com/
 
 ---
