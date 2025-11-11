@@ -9,7 +9,7 @@ export default {
     
     // API 端点：检查链接状态
     if (url.pathname === '/api/check-link') {
-      const subscriptionUrl = 'https://mi1.tcsub999.netlib.re/TC520/99';
+      const subscriptionUrl = '请填写你的订阅链接';
       
       try {
         const response = await fetch(subscriptionUrl, {
