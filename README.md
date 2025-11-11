@@ -184,13 +184,13 @@ const subscriptionUrl = 'https://你的新链接.com';
 
 部署后请验证:
 
-- [ ] 页面正常加载（紫色渐变背景 + 白色卡片）
-- [ ] 看到黄色"正在检测..."标签
-- [ ] 3-5秒后变为绿色✓或红色✗
-- [ ] 点击紫色按钮，弹出"已复制"
-- [ ] 点击青色按钮，跳转 Telegram
-- [ ] 手机浏览器测试正常
-- [ ] 刷新页面，功能依然正常
+- ✅ 页面正常加载（紫色渐变背景 + 白色卡片）
+- ✅ 看到黄色"正在检测..."标签
+- ✅ 3-5秒后变为绿色✓或红色✗
+- ✅ 点击紫色按钮，弹出"已复制"
+- ✅ 点击青色按钮，跳转 Telegram
+- ✅ 手机浏览器测试正常
+- ✅ 刷新页面，功能依然正常
 
 ---
 
@@ -239,16 +239,16 @@ const subscriptionUrl = 'https://你的新链接.com';
 
 ## 🔒 隐私提醒
 
-- ✅ 确保 GitHub 仓库为 **Private**
-- ✅ 不要公开分享订阅链接
+
 - ✅ 定期更新链接
 
 ---
 
 ## 📞 支持
 
-- **Telegram**: https://t.me/zyssadmin
-- **Cloudflare Docs**: https://developers.cloudflare.com/
+- **Telegram群组**: https://t.me/zyssadmin
+- telegram作者：https://t.me/ym94203
+- **Cloudflare Docs支持**: https://developers.cloudflare.com/
 
 ---
 
