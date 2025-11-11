@@ -14,7 +14,9 @@
 
 ```
 ⚠️ 免责声明
-本免责声明适用于 GitHub 上的 “snipets” 项目（以下简称“本项目”），项目链接为：https://github.com/xtgm/hello-snippets
+本免责声明适用于 GitHub 上的 “snipets” 项目（以下简称“本项目”）.
+
+项目链接为：[https://github.com/xtgm/hello-snippets](https://github.com/xtgm/hello-snippets)
 
 用途
 本项目仅供教育、研究和安全测试目的而设计和开发。旨在为安全研究人员、学术界人士及技术爱好者提供一个探索和实践网络通信技术的工具。
