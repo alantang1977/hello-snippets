@@ -9,7 +9,7 @@ export default {
     
     // API 端点：检查链接状态
     if (url.pathname === '/api/check-link') {
-      const subscriptionUrl = 'https://mi1.tcsub999.netlib.re/TC520/99';
+      const subscriptionUrl = '请填写你的订阅链接';
       
       try {
         const response = await fetch(subscriptionUrl, {
@@ -235,7 +235,7 @@ function getHTML() {
             您的代理服务正在正常运行,享受安全、快速的网络连接体验
         </p>
         
-        <a href="https://mi1.tcsub999.netlib.re/TC520/99" class="button button-purple" onclick="copyToClipboard(this.href); return false;">
+        <a href="请填写你的订阅链接" class="button button-purple" onclick="copyToClipboard(this.href); return false;">
             烈火公益订阅链接（点击复制）
         </a>
         
