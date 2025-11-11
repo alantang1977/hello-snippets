@@ -4,7 +4,7 @@
 # ============================================
 
 # Workers 配置
-name = "hello-snippets"
+name = "vpn20251111"
 main = "worker.js"
 compatibility_date = "2024-01-01"
 
