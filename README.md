@@ -1,4 +1,6 @@
-# 🚀 Hello Snippets - 双模式完美支持
+# 🚀 Hello Snippets - 双模式完美支持 【更新完成 完美支持worker部署 支持Pages GitHub 部署】
+
+特别声明：此项目不支持pages上传部署！ 【取消上传部署的方式禁上传】
 
 一个美观的订阅链接展示页面，具有自动链接状态检测功能。
 
