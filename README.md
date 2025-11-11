@@ -1,4 +1,5 @@
-# 🚀 Hello Snippets - 双模式完美支持 【更新完成 完美支持worker部署 支持Pages GitHub 部署】
+# 🚀 Hello Snippets -   
+双模式完美支持 【更新完成 完美支持worker部署 支持Pages GitHub 部署】
 
 特别声明：此项目不支持pages上传部署！ 【取消上传部署的方式禁上传】
 
