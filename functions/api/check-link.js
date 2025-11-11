@@ -5,7 +5,7 @@
 // ============================================
 
 export async function onRequest(context) {
-  const subscriptionUrl = 'https://mi1.tcsub999.netlib.re/TC520/99';
+  const subscriptionUrl = '请填写你的订阅链接';
   
   try {
     const response = await fetch(subscriptionUrl, {
